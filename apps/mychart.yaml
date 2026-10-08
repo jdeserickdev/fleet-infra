@@ -6,7 +6,7 @@ metadata:
 spec:
   type: oci
   interval: 10m
-  url: oci://registry-1.docker.io/<your-docker-id>
+  url: oci://registry-1.docker.io/iv03rson
   secretRef:
     name: dockerhub-read
 ---
